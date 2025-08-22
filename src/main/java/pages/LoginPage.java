@@ -2,9 +2,9 @@ package pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-import org.testng.Assert;
 import utils.Assertions;
 import utils.BrowserActions;
+import utils.CustomSoftAssertions;
 import utils.ElementActions;
 
 public class LoginPage {
@@ -55,9 +55,7 @@ public class LoginPage {
     }
 
     public void softValidateSuccessfulLogin() {
-        Assertions.assertions.assertEquals(BrowserActions.getURL(driver), "https://www.sauceddemo.com/inventory.html",
-            "URL after login is not as expected");
-        Assertions.assertions.assertEquals(ElementActions.getTheText(driver, homePageTitle), "Swag Ladbs",
-            "Home page title is not as expected");
+        CustomSoftAssertions.customSoftAssertions.assertEquals(BrowserActions.getURL(driver), "https://www.sauceddemo.com/inventory.html", "URL after login is not as expected");
+        CustomSoftAssertions.customSoftAssertions.assertEquals(ElementActions.getTheText(driver, homePageTitle), "Swag Ladbs", "Home page title is not as expected");
     }
 }

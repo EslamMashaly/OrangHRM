@@ -8,8 +8,6 @@ public class Assertions extends SoftAssert {
     private Assertions() {
     }
 
-    public static Assertions assertions = new Assertions();
-
 
     public static <T> void validateEquals(T actual, T expected, String errorMessage) {
         Assert.assertEquals(actual, expected, errorMessage);
@@ -43,13 +41,4 @@ public class Assertions extends SoftAssert {
         Assert.assertFalse(condition);
     }
 
-    //Soft Assertions
-    public static void customSoftAssertAll() {
-        try {
-            assertions.assertAll();
-        } catch (AssertionError e) {
-            throw e;
-        }
-
-    }
 }
