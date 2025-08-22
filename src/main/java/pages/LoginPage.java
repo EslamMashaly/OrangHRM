@@ -47,10 +47,17 @@ public class LoginPage {
 
     //Validations
     public void validateSuccessfulLogin() {
-        Assertions.assertEquals(ElementActions.getTheText(driver, homePageTitle), "Swag Labs");
+        Assertions.validateEquals(ElementActions.getTheText(driver, homePageTitle), "Swag Labs");
     }
 
     public void validateFailedLogin() {
-        Assertions.assertEquals(getErrorMessage(), "Epic sadface: Username and password do not match any user in this service");
+        Assertions.validateEquals(getErrorMessage(), "Epic sadface: Username and password do not match any user in this service");
+    }
+
+    public void softValidateSuccessfulLogin() {
+        Assertions.assertions.assertEquals(BrowserActions.getURL(driver), "https://www.sauceddemo.com/inventory.html",
+            "URL after login is not as expected");
+        Assertions.assertions.assertEquals(ElementActions.getTheText(driver, homePageTitle), "Swag Ladbs",
+            "Home page title is not as expected");
     }
 }
