@@ -7,16 +7,16 @@ import org.openqa.selenium.WebElement;
 public class ElementActions {
 
     public static WebElement findElement(WebDriver driver, By locator) {
-        Waits.waitForElementToBeVisible(driver, locator);
         return driver.findElement(locator);
     }
 
     public static void clickOnElement(WebDriver driver, By locator) {
         Waits.waitForElementToBeClickable(driver, locator);
-        driver.findElement(locator).click();
+        findElement(driver,locator).click();
     }
 
     public static void sendData(WebDriver driver, By locator, String data) {
+        Waits.waitForElementToBeVisible(driver,locator);
         findElement(driver, locator).sendKeys(data);
     }
 
