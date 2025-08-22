@@ -1,0 +1,55 @@
+package pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.testng.Assert;
+import utils.BrowserActions;
+import utils.ElementActions;
+
+public class LoginPage {
+    //Variables
+    private WebDriver driver;
+    private final By usernameField = By.id("user-name");
+    private final By passwordField = By.id("password");
+    private final By loginButton = By.id("login-button");
+    private final By homePageTitle = By.className("app_logo");
+    private final By errorMessage = By.cssSelector("h3[data-test='error']");
+
+    //Navigation
+    public void goToLoginPage() {
+        BrowserActions.goToURL(driver, "https://www.saucedemo.com/");
+    }
+
+    //Actions
+    public LoginPage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    public LoginPage enterUsername(String username) {
+        ElementActions.sendData(driver, usernameField, username);
+        return this;
+    }
+
+    public LoginPage enterPassword(String password) {
+        ElementActions.sendData(driver, passwordField, password);
+        return this;
+    }
+
+    public LoginPage clickOnLoginButton() {
+        ElementActions.clickOnElement(driver, loginButton);
+        return this;
+    }
+
+    public String getErrorMessage() {
+        return ElementActions.getTheText(driver, errorMessage);
+    }
+
+    //Validations
+    public void validateSuccessfulLogin() {
+        Assert.assertEquals(ElementActions.getTheText(driver, homePageTitle), "Swag Labs");
+    }
+
+    public void validateFailedLogin() {
+        Assert.assertEquals(getErrorMessage(), "Epic sadface: Username and password do not match any user in this service");
+    }
+}
