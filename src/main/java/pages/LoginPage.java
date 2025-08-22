@@ -3,6 +3,7 @@ package pages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
+import utils.Assertions;
 import utils.BrowserActions;
 import utils.ElementActions;
 
@@ -46,10 +47,10 @@ public class LoginPage {
 
     //Validations
     public void validateSuccessfulLogin() {
-        Assert.assertEquals(ElementActions.getTheText(driver, homePageTitle), "Swag Labs");
+        Assertions.assertEquals(ElementActions.getTheText(driver, homePageTitle), "Swag Labs");
     }
 
     public void validateFailedLogin() {
-        Assert.assertEquals(getErrorMessage(), "Epic sadface: Username and password do not match any user in this service");
+        Assertions.assertEquals(getErrorMessage(), "Epic sadface: Username and password do not match any user in this service");
     }
 }
