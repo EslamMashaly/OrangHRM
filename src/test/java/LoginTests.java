@@ -1,16 +1,14 @@
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 import pages.LoginPage;
+import utils.DriverManager;
 
 public class LoginTests {
-    private WebDriver driver;
 
     @Test
     public void testSuccessfulLogin() {
-        new LoginPage(driver)
+        new LoginPage(DriverManager.getDriver())
                 .enterUsername("standard_user")
                 .enterPassword("secret_sauce")
                 .clickOnLoginButton()
@@ -20,7 +18,7 @@ public class LoginTests {
 
     @Test
     public void testFailedLogin() {
-        new LoginPage(driver)
+        new LoginPage(DriverManager.getDriver())
                 .enterUsername("standard_udser")
                 .enterPassword("secret_sauce")
                 .clickOnLoginButton()
@@ -30,14 +28,13 @@ public class LoginTests {
 
     @BeforeClass
     public void setUp() {
-        driver = new ChromeDriver();
-        driver.manage().window().maximize();
-        LoginPage loginPage = new LoginPage(driver);
+        DriverManager.initializeDriver("chrome");
+        LoginPage loginPage = new LoginPage(DriverManager.getDriver());
         loginPage.goToLoginPage();
     }
 
     @AfterClass
     public void tearDown() {
-        driver.quit();
+        DriverManager.quitDriver();
     }
 }
