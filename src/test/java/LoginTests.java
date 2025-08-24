@@ -2,13 +2,13 @@ import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 import pages.LoginPage;
-import utils.DriverManager;
+import driver.GUIDriver;
 
 public class LoginTests {
 
     @Test
     public void testSuccessfulLogin() {
-        new LoginPage(DriverManager.getDriver())
+        new LoginPage(GUIDriver.getDriver())
                 .enterUsername("standard_user")
                 .enterPassword("secret_sauce")
                 .clickOnLoginButton()
@@ -18,7 +18,7 @@ public class LoginTests {
 
     @Test
     public void testFailedLogin() {
-        new LoginPage(DriverManager.getDriver())
+        new LoginPage(GUIDriver.getDriver())
                 .enterUsername("standard_udser")
                 .enterPassword("secret_sauce")
                 .clickOnLoginButton()
@@ -28,13 +28,13 @@ public class LoginTests {
 
     @BeforeClass
     public void setUp() {
-        DriverManager.initializeDriver("chrome");
-        LoginPage loginPage = new LoginPage(DriverManager.getDriver());
+        GUIDriver.initializeDriver("chrome");
+        LoginPage loginPage = new LoginPage(GUIDriver.getDriver());
         loginPage.goToLoginPage();
     }
 
     @AfterClass
     public void tearDown() {
-        DriverManager.quitDriver();
+        GUIDriver.quitDriver();
     }
 }
