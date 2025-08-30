@@ -4,16 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="346746f1-39f9-42f1-90d8-58058f9bb2ef" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/driver/AbstractDriverInitializer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/driver/ChromeFactory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/driver/DriverFactoryProducer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/driver/EdgeFactory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/driver/FirefoxFactory.java" afterDir="false" />
+    <list default="true" id="346746f1-39f9-42f1-90d8-58058f9bb2ef" name="Changes" comment="Adding Logging configurations with sldj2 and log4j framework">
+      <change afterPath="$PROJECT_DIR$/src/main/resources/log4j2.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/BrowserManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/driver/BrowserManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/DriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/driver/DriverManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/LoginTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/LoginTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/driver/DriverFactoryProducer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/driver/DriverFactoryProducer.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -110,5 +106,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Adding Logging configurations with sldj2 and log4j framework" />
+    <option name="LAST_COMMIT_MESSAGE" value="Adding Logging configurations with sldj2 and log4j framework" />
   </component>
 </project>
