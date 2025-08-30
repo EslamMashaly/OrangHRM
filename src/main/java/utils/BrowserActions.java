@@ -8,9 +8,11 @@ public class BrowserActions {
 
     public static void goToURL(WebDriver driver, String url) {
         driver.get(url);
+        Logging.info("Navigated to URL: " + url);
     }
 
     public static String getURL(WebDriver driver) {
+        Logging.info("Getting current URL: " + driver.getCurrentUrl());
         return driver.getCurrentUrl();
     }
 }

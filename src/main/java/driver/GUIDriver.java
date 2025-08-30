@@ -1,6 +1,8 @@
 package driver;
 
 import org.openqa.selenium.WebDriver;
+import utils.Logging;
+
 
 public class GUIDriver {
     private static final ThreadLocal<WebDriver> driverThreadLocal = new ThreadLocal<>();
@@ -12,6 +14,7 @@ public class GUIDriver {
     public static void initializeDriver(String browserType) {
         WebDriver driver = DriverFactoryProducer.getFactory(browserType).startDriver();
         setDriver(driver);
+        Logging.info("Initialized " + browserType + " driver.");
     }
 
     public static void setDriver(WebDriver driver) {
@@ -30,6 +33,7 @@ public class GUIDriver {
         if (driver != null) {
             driver.quit();
             driverThreadLocal.remove(); // Clear the ThreadLocal reference
+            Logging.info("WebDriver has been quit and resources released.");
         }
     }
 }

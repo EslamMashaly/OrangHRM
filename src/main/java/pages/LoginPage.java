@@ -27,12 +27,12 @@ public class LoginPage {
     }
 
     public LoginPage enterUsername(String username) {
-        ElementActions.sendData(driver, usernameField, username);
+        ElementActions.type(driver, usernameField, username);
         return this;
     }
 
     public LoginPage enterPassword(String password) {
-        ElementActions.sendData(driver, passwordField, password);
+        ElementActions.type(driver, passwordField, password);
         return this;
     }
 
