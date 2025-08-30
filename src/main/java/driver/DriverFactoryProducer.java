@@ -1,6 +1,5 @@
 package driver;
 
-import org.openqa.selenium.WebDriver;
 
 public class DriverFactoryProducer {
     public static AbstractDriverInitializer getFactory(String browserName) {
