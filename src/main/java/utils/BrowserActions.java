@@ -15,4 +15,8 @@ public class BrowserActions {
         Logging.info("Getting current URL: " + driver.getCurrentUrl());
         return driver.getCurrentUrl();
     }
+    public static void refreshPage(WebDriver driver) {
+        driver.navigate().refresh();
+        Logging.info("Page refreshed");
+    }
 }
