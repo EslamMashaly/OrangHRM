@@ -1,0 +1,61 @@
+[DEBUG] - [04-09-2025 19:50:20] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [04-09-2025 19:50:20] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [04-09-2025 19:50:30] [main] [driver.GUIDriver] - Initialized edge driver.
+[INFO] - [04-09-2025 19:50:32] [main] [utils.BrowserActions] - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+[INFO] - [04-09-2025 19:50:33] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 19:50:33] [main] [utils.ElementActions] - Typed 'Admin' into element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 19:50:33] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 19:50:33] [main] [utils.ElementActions] - Typed 'admin123' into element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 19:50:33] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 19:50:33] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 19:50:35] [main] [utils.ElementActions] - Finding element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 19:50:37] [main] [utils.ElementActions] - Clicked on element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 19:50:37] [main] [utils.ElementActions] - Getting text from element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:50:38] [main] [utils.ElementActions] - Finding element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:50:38] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[class='oxd-button oxd-button--medium oxd-button--secondary']
+[INFO] - [04-09-2025 19:50:38] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[class='oxd-button oxd-button--medium oxd-button--secondary']
+[INFO] - [04-09-2025 19:50:39] [main] [utils.ElementActions] - Finding element: By.cssSelector: div.oxd-select-text
+[INFO] - [04-09-2025 19:50:39] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: div.oxd-select-text
+[INFO] - [04-09-2025 19:50:39] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 19:50:39] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Type for hints...']
+[INFO] - [04-09-2025 19:50:39] [main] [utils.ElementActions] - Typed 'Sagar hag hgfkag' into element: By.cssSelector: input[placeholder='Type for hints...']
+[INFO] - [04-09-2025 19:50:42] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 19:50:42] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 19:50:42] [main] [utils.ElementActions] - Finding element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[1]/div/div[4]/div/div[2]/input
+[INFO] - [04-09-2025 19:50:42] [main] [utils.ElementActions] - Typed 'EslamHasan123' into element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[1]/div/div[4]/div/div[2]/input
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Finding element: By.xpath: //label[text()='Status']/../following-sibling::div//div[contains(@class,'oxd-select-text')]
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Clicked on element: By.xpath: //label[text()='Status']/../following-sibling::div//div[contains(@class,'oxd-select-text')]
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Finding element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[2]/div/div[1]/div/div[2]/input
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Typed 'Password123@' into element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[2]/div/div[1]/div/div[2]/input
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Finding element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[2]/div/div[2]/div/div[2]/input
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Typed 'Password123@' into element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[2]/div/div[2]/div/div[2]/input
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Finding element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[3]/button[2]
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Clicked on element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[3]/button[2]
+[INFO] - [04-09-2025 19:50:43] [main] [utils.ElementActions] - Getting text from element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:50:48] [main] [utils.ElementActions] - Finding element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:50:48] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[class='oxd-input-group oxd-input-field-bottom-space'] div input[class='oxd-input oxd-input--active']
+[INFO] - [04-09-2025 19:50:48] [main] [utils.ElementActions] - Typed 'EslamHasan123' into element: By.cssSelector: div[class='oxd-input-group oxd-input-field-bottom-space'] div input[class='oxd-input oxd-input--active']
+[INFO] - [04-09-2025 19:50:48] [main] [utils.ElementActions] - Finding element: By.cssSelector: div.oxd-select-text
+[INFO] - [04-09-2025 19:50:48] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: div.oxd-select-text
+[INFO] - [04-09-2025 19:50:48] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 19:50:49] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Type for hints...']
+[INFO] - [04-09-2025 19:50:49] [main] [utils.ElementActions] - Typed 'Sagar hag hgfkag' into element: By.cssSelector: input[placeholder='Type for hints...']
+[INFO] - [04-09-2025 19:50:52] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 19:50:52] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 19:50:52] [main] [utils.ElementActions] - Finding element: By.xpath: //label[text()='Status']/../following-sibling::div//div[contains(@class,'oxd-select-text')]
+[INFO] - [04-09-2025 19:50:52] [main] [utils.ElementActions] - Clicked on element: By.xpath: //label[text()='Status']/../following-sibling::div//div[contains(@class,'oxd-select-text')]
+[INFO] - [04-09-2025 19:50:52] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 19:50:52] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 19:50:52] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 19:50:53] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[class='orangehrm-container'] button:nth-child(1)
+[INFO] - [04-09-2025 19:50:53] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: div[class='orangehrm-container'] button:nth-child(1)
+[INFO] - [04-09-2025 19:50:54] [main] [utils.ElementActions] - Finding element: By.cssSelector: .oxd-button.oxd-button--medium.oxd-button--label-danger.orangehrm-button-margin
+[INFO] - [04-09-2025 19:50:54] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: .oxd-button.oxd-button--medium.oxd-button--label-danger.orangehrm-button-margin
+[INFO] - [04-09-2025 19:50:54] [main] [utils.ElementActions] - Finding element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 19:50:55] [main] [utils.ElementActions] - Clicked on element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 19:50:55] [main] [utils.ElementActions] - Getting text from element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:50:56] [main] [utils.ElementActions] - Finding element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:50:56] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.

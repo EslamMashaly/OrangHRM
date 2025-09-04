@@ -1,0 +1,17 @@
+[DEBUG] - [04-09-2025 15:45:40] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [04-09-2025 15:45:41] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [04-09-2025 15:45:44] [main] [driver.GUIDriver] - Initialized chrome driver.
+[INFO] - [04-09-2025 15:45:46] [main] [utils.BrowserActions] - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[INFO] - [04-09-2025 15:45:46] [main] [utils.ElementActions] - Element found: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 15:45:47] [main] [utils.ElementActions] - Typed 'Admin' into element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 15:45:47] [main] [utils.ElementActions] - Element found: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 15:45:47] [main] [utils.ElementActions] - Typed 'admin123' into element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 15:45:47] [main] [utils.ElementActions] - Element found: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 15:45:47] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 15:45:48] [main] [utils.ElementActions] - Element found: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 15:45:49] [main] [utils.ElementActions] - Clicked on element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 15:45:49] [main] [utils.ElementActions] - Getting text from element: By.cssSelector: div[class='orangehrm-horizontal-padding orangehrm-vertical-padding'] span[class='oxd-text oxd-text--span']
+[INFO] - [04-09-2025 15:45:49] [main] [utils.ElementActions] - Element found: By.cssSelector: div[class='orangehrm-horizontal-padding orangehrm-vertical-padding'] span[class='oxd-text oxd-text--span']
+[INFO] - [04-09-2025 15:45:50] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.

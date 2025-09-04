@@ -1,0 +1,24 @@
+[DEBUG] - [04-09-2025 17:11:39] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [04-09-2025 17:11:39] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [04-09-2025 17:11:42] [main] [driver.GUIDriver] - Initialized chrome driver.
+[INFO] - [04-09-2025 17:11:44] [main] [utils.BrowserActions] - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[INFO] - [04-09-2025 17:11:45] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 17:11:45] [main] [utils.ElementActions] - Typed 'Admin' into element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 17:11:45] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 17:11:45] [main] [utils.ElementActions] - Typed 'admin123' into element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 17:11:45] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 17:11:45] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 17:11:46] [main] [utils.ElementActions] - Finding element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 17:11:47] [main] [utils.ElementActions] - Clicked on element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 17:11:48] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[class='oxd-button oxd-button--medium oxd-button--secondary']
+[INFO] - [04-09-2025 17:11:48] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[class='oxd-button oxd-button--medium oxd-button--secondary']
+[INFO] - [04-09-2025 17:11:49] [main] [utils.ElementActions] - Finding element: By.cssSelector: div.oxd-select-text
+[INFO] - [04-09-2025 17:11:49] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: div.oxd-select-text
+[INFO] - [04-09-2025 17:11:49] [main] [utils.ElementActions] - Finding element: By.cssSelector: div[role='listbox'] > div
+[INFO] - [04-09-2025 17:11:52] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Type for hints...']
+[INFO] - [04-09-2025 17:11:52] [main] [utils.ElementActions] - Typed 'Timothy Lewis Amiano' into element: By.cssSelector: input[placeholder='Type for hints...']
+[INFO] - [04-09-2025 17:11:52] [main] [utils.ElementActions] - Selecting from dropdown: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[1]/div/div[3]/div/div[2]/div/div/div[1]
+[INFO] - [04-09-2025 17:11:52] [main] [utils.Scroll] - Scrolled to element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[1]/div/div[3]/div/div[2]/div/div/div[1]
+[INFO] - [04-09-2025 17:11:53] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.

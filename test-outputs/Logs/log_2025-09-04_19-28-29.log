@@ -1,0 +1,19 @@
+[DEBUG] - [04-09-2025 19:28:30] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [04-09-2025 19:28:30] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [04-09-2025 19:28:37] [main] [driver.GUIDriver] - Initialized chrome driver.
+[INFO] - [04-09-2025 19:28:37] [main] [utils.BrowserActions] - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+[INFO] - [04-09-2025 19:28:39] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 19:28:40] [main] [utils.ElementActions] - Typed 'Admin' into element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 19:28:40] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 19:28:40] [main] [utils.ElementActions] - Typed 'admin123' into element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 19:28:40] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 19:28:41] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 19:28:41] [main] [utils.ElementActions] - Finding element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 19:28:43] [main] [utils.ElementActions] - Clicked on element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 19:28:43] [main] [utils.ElementActions] - Getting text from element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:28:44] [main] [utils.Scroll] - Scrolled to element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:28:44] [main] [utils.ElementActions] - Finding element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 19:28:44] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[class='oxd-button oxd-button--medium oxd-button--secondary']
+[INFO] - [04-09-2025 19:28:46] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.

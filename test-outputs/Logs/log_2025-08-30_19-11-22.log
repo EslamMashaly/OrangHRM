@@ -1,0 +1,15 @@
+[DEBUG] - [30-08-2025 19:11:23] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [30-08-2025 19:11:23] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [30-08-2025 19:11:26] [main] [driver.GUIDriver] - Initialized chrome driver.
+[INFO] - [30-08-2025 19:11:28] [main] [utils.BrowserActions] - Navigated to URL: https://www.saucedemo.com/
+[INFO] - [30-08-2025 19:11:29] [main] [utils.ElementActions] - Element found: By.id: user-name
+[INFO] - [30-08-2025 19:11:29] [main] [utils.ElementActions] - Typed 'standard_udser' into element: By.id: user-name
+[INFO] - [30-08-2025 19:11:29] [main] [utils.ElementActions] - Element found: By.id: password
+[INFO] - [30-08-2025 19:11:30] [main] [utils.ElementActions] - Typed 'secret_sauce' into element: By.id: password
+[INFO] - [30-08-2025 19:11:30] [main] [utils.ElementActions] - Element found: By.id: login-button
+[INFO] - [30-08-2025 19:11:30] [main] [utils.ElementActions] - Clicked on element: By.id: login-button
+[INFO] - [30-08-2025 19:11:30] [main] [utils.ElementActions] - Getting text from element: By.cssSelector: h3[data-test='error']
+[INFO] - [30-08-2025 19:11:30] [main] [utils.ElementActions] - Element found: By.cssSelector: h3[data-test='error']
+[INFO] - [30-08-2025 19:11:31] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.

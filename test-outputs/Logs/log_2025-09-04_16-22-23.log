@@ -1,0 +1,21 @@
+[DEBUG] - [04-09-2025 16:22:23] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [04-09-2025 16:22:24] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [04-09-2025 16:22:27] [main] [driver.GUIDriver] - Initialized chrome driver.
+[INFO] - [04-09-2025 16:22:28] [main] [utils.BrowserActions] - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[INFO] - [04-09-2025 16:22:30] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 16:22:30] [main] [utils.Scroll] - Scrolled to element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 16:22:30] [main] [utils.ElementActions] - Typed 'Admin' into element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 16:22:30] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 16:22:31] [main] [utils.Scroll] - Scrolled to element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 16:22:31] [main] [utils.ElementActions] - Typed 'admin123' into element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 16:22:31] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 16:22:31] [main] [utils.Scroll] - Scrolled to element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 16:22:32] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 16:22:32] [main] [utils.ElementActions] - Finding element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 16:22:32] [main] [utils.Scroll] - Scrolled to element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 16:22:33] [main] [utils.ElementActions] - Clicked on element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 16:22:33] [main] [utils.ElementActions] - Getting text from element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 16:22:33] [main] [utils.ElementActions] - Finding element: By.cssSelector: div.orangehrm-horizontal-padding.orangehrm-vertical-padding span.oxd-text.oxd-text--span
+[INFO] - [04-09-2025 16:22:34] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.

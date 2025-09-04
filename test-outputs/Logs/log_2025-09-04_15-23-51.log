@@ -1,0 +1,15 @@
+[DEBUG] - [04-09-2025 15:23:51] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [04-09-2025 15:23:52] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [04-09-2025 15:23:55] [main] [driver.GUIDriver] - Initialized chrome driver.
+[INFO] - [04-09-2025 15:23:57] [main] [utils.BrowserActions] - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[INFO] - [04-09-2025 15:23:58] [main] [utils.ElementActions] - Element found: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 15:23:58] [main] [utils.ElementActions] - Typed 'Admin' into element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 15:23:58] [main] [utils.ElementActions] - Element found: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 15:23:58] [main] [utils.ElementActions] - Typed 'admin123' into element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 15:23:58] [main] [utils.ElementActions] - Element found: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 15:23:58] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 15:24:00] [main] [utils.ElementActions] - Element found: By.xpath: //a[@href='/web/index.php/admin/viewAdminModule']
+[INFO] - [04-09-2025 15:24:00] [main] [utils.ElementActions] - Clicked on element: By.xpath: //a[@href='/web/index.php/admin/viewAdminModule']
+[INFO] - [04-09-2025 15:24:01] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.

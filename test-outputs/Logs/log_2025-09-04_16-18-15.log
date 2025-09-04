@@ -1,0 +1,21 @@
+[DEBUG] - [04-09-2025 16:18:15] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [04-09-2025 16:18:15] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [04-09-2025 16:18:18] [main] [driver.GUIDriver] - Initialized chrome driver.
+[INFO] - [04-09-2025 16:18:21] [main] [utils.BrowserActions] - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[INFO] - [04-09-2025 16:18:22] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 16:18:22] [main] [utils.Scroll] - Scrolled to element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 16:18:22] [main] [utils.ElementActions] - Typed 'Admin' into element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 16:18:22] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 16:18:22] [main] [utils.Scroll] - Scrolled to element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 16:18:22] [main] [utils.ElementActions] - Typed 'admin123' into element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 16:18:22] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 16:18:22] [main] [utils.Scroll] - Scrolled to element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 16:18:22] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 16:18:24] [main] [utils.ElementActions] - Finding element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 16:18:24] [main] [utils.Scroll] - Scrolled to element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 16:18:25] [main] [utils.ElementActions] - Clicked on element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 16:18:30] [main] [utils.ElementActions] - Getting text from element: By.xpath: //span[contains(text(),'Records Found')]
+[INFO] - [04-09-2025 16:18:30] [main] [utils.ElementActions] - Finding element: By.xpath: //span[contains(text(),'Records Found')]
+[INFO] - [04-09-2025 16:18:30] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.

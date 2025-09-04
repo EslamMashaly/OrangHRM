@@ -1,0 +1,19 @@
+[DEBUG] - [04-09-2025 16:56:36] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml"
+[INFO] - [04-09-2025 16:56:37] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\TECHNICAL\AppData\Local\JetBrains\IdeaIC2022.3\temp-testng-customsuite.xml
+
+[INFO] - [04-09-2025 16:56:40] [main] [driver.GUIDriver] - Initialized chrome driver.
+[INFO] - [04-09-2025 16:56:41] [main] [utils.BrowserActions] - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[INFO] - [04-09-2025 16:56:43] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 16:56:43] [main] [utils.ElementActions] - Typed 'Admin' into element: By.cssSelector: input[placeholder='Username']
+[INFO] - [04-09-2025 16:56:43] [main] [utils.ElementActions] - Finding element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 16:56:43] [main] [utils.ElementActions] - Typed 'admin123' into element: By.cssSelector: input[placeholder='Password']
+[INFO] - [04-09-2025 16:56:43] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 16:56:43] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[type='submit']
+[INFO] - [04-09-2025 16:56:45] [main] [utils.ElementActions] - Finding element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 16:56:46] [main] [utils.ElementActions] - Clicked on element: By.xpath: //span[normalize-space()='Admin']
+[INFO] - [04-09-2025 16:56:46] [main] [utils.ElementActions] - Finding element: By.cssSelector: button[class='oxd-button oxd-button--medium oxd-button--secondary']
+[INFO] - [04-09-2025 16:56:47] [main] [utils.ElementActions] - Clicked on element: By.cssSelector: button[class='oxd-button oxd-button--medium oxd-button--secondary']
+[INFO] - [04-09-2025 16:56:47] [main] [utils.ElementActions] - Selecting from dropdown: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[1]/div/div[1]/div/div[2]/div/div/div[1]
+[INFO] - [04-09-2025 16:56:47] [main] [utils.Scroll] - Scrolled to element: By.xpath: //*[@id="app"]/div[1]/div[2]/div[2]/div/div/form/div[1]/div/div[1]/div/div[2]/div/div/div[1]
+[INFO] - [04-09-2025 16:56:48] [main] [driver.GUIDriver] - WebDriver has been quit and resources released.
