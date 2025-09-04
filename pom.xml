@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.sfw</groupId>
-    <artifactId>SeleniumFramework</artifactId>
+    <artifactId>OrangeHRMTask</artifactId>
     <version>1.0-SNAPSHOT</version>
     <dependencies>
 
@@ -52,6 +52,12 @@
             <artifactId>cucumber-testng</artifactId>
             <version>7.18.1</version>
             <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>io.rest-assured</groupId>
+            <artifactId>rest-assured</artifactId>
+            <version>5.3.0</version>
         </dependency>
     </dependencies>
 
