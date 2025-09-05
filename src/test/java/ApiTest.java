@@ -6,37 +6,27 @@ import pages.LoginPage;
 import utils.Assertions;
 import utils.BrowserActions;
 import utils.CandidateApiHelper;
+import utils.readers.PropertiesReader;
 
 public class ApiTest {
-    CandidateApiHelper api;
-    int candidateId;
-    String candidateEmail = "hybrid.user@test.com";
+
     @Test
-    public void testSuccessfulLogin() {
+    public void testSuccessfulLogin() throws InterruptedException {
         new LoginPage(GUIDriver.getDriver())
+                .goToLoginPage(PropertiesReader.pathsData.getProperty("url"))
                 .enterUsername("Admin")
                 .enterPassword("admin123")
                 .clickOnLoginButton()
                 .goToRecruitmentPage();
-        candidateId = api.createCandidate("Eslam", "Ali", candidateEmail, "1");
+        String sessionCookie = BrowserActions.getCookie(GUIDriver.getDriver(), "orangehrm");
+        int candidateId = CandidateApiHelper.addCandidate(sessionCookie);
+        CandidateApiHelper.deleteCandidate(sessionCookie, candidateId);
 
     }
-    @Test(dependsOnMethods = "testSuccessfulLogin")
-    public void deleteCandidateViaApiAndVerifyInUI() {
-        api.deleteCandidate(candidateId);
-
-        // Refresh UI
-        BrowserActions.refreshPage(GUIDriver.getDriver());
-
-        // Verify candidate is removed
-//        Assert.assertFalse(recruitmentPage.isCandidatePresent(candidateEmail), "Candidate still present after deletion!");
-    }
-
 
     @BeforeClass
     public void setUp() {
-        GUIDriver.initializeDriver("chrome");
-        api = new CandidateApiHelper();
+        GUIDriver.initializeDriver(PropertiesReader.pathsData.getProperty("browser"));
     }
     @AfterClass
     public void tearDown() {

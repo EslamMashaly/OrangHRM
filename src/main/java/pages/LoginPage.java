@@ -16,8 +16,9 @@ public class LoginPage {
         this.driver = driver;
     }
 
-    public void goToLoginPage(String url) {
+    public LoginPage goToLoginPage(String url) {
         BrowserActions.goToURL(driver, url);
+        return this;
     }
 
     public LoginPage enterUsername(String username) {

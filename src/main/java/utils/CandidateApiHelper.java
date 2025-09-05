@@ -1,61 +1,62 @@
 package utils;
 
 import io.restassured.RestAssured;
+import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 import utils.readers.PropertiesReader;
 
+import java.util.HashMap;
 import java.util.Map;
 
 import static io.restassured.RestAssured.given;
 
 public class CandidateApiHelper {
+    public CandidateApiHelper() {
+    }
 
-    private final String baseUrl = "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2";
-    private final String token = getToken();
-    public String getToken() {
-        RestAssured.baseURI = baseUrl;
+    static {
+        RestAssured.baseURI = PropertiesReader.pathsData.getProperty("url");
+    }
 
-        Response response = RestAssured
-                .given()
-                .contentType("application/json")
-                .body("{\"username\":\"" + PropertiesReader.pathsData.getProperty("username") + "\", \"password\":\"" + PropertiesReader.pathsData.getProperty("password") + "\"}")
+    public static int addCandidate(String sessionCookie) throws InterruptedException {
+        Map<String, Object> candidatePayload = new HashMap<>();
+        candidatePayload.put("firstName", "Eslam");
+        candidatePayload.put("middleName", null);
+        candidatePayload.put("lastName", "Khaled");
+        candidatePayload.put("email", "hybrid.user@test.com");
+        candidatePayload.put("contactNumber", null);
+        candidatePayload.put("keywords", null);
+        candidatePayload.put("comment", null);
+        candidatePayload.put("dateOfApplication", "2025-09-05");
+        candidatePayload.put("consentToKeepData", false);
+        candidatePayload.put("vacancyId", 5);
+
+        Response createResponse = given()
+                .contentType(ContentType.JSON)
+                .cookie("orangehrm", sessionCookie)
+                .body(candidatePayload)
                 .when()
-                .post("/auth/validate")
+                .post("/web/index.php/api/v2/recruitment/candidates")
                 .then()
                 .statusCode(200)
                 .extract().response();
 
-        return response.jsonPath().getString("token"); // Adjust if key is different
-    }
-    public int createCandidate(String firstName, String lastName, String email, String vacancyId) {
-        RestAssured.baseURI = baseUrl;
-
-        Response response = given()
-                .header("Authorization", "Bearer " + token)
-                .contentType("application/json")
-                .body(Map.of(
-                        "firstName", firstName,
-                        "lastName", lastName,
-                        "email", email,
-                        "vacancyId", vacancyId
-                ))
-                .when()
-                .post("/recruitment/candidates")
-                .then()
-                .statusCode(201)
-                .extract().response();
-
-        return response.jsonPath().getInt("data.id");
+        int candidateId = createResponse.jsonPath().getInt("data.id");
+        Thread.sleep(4000);
+        return candidateId;
     }
 
-    public void deleteCandidate(int candidateId) {
-        RestAssured.baseURI = baseUrl;
+    public static void deleteCandidate(String sessionCookie, int candidateId) {
+        Map<String, Object> deletePayload = new HashMap<>();
+        deletePayload.put("ids", new int[]{candidateId});
 
         given()
-                .header("Authorization", "Bearer " + token)
+                .contentType(ContentType.JSON)
+                .cookie("orangehrm", sessionCookie)
+                .body(deletePayload)
                 .when()
-                .delete("/recruitment/candidates/" + candidateId)
+                .delete("/web/index.php/api/v2/recruitment/candidates")
                 .then()
-                .statusCode(204);
+                .statusCode(200);
     }
 }
